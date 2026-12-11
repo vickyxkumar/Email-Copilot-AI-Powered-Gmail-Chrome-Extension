@@ -68,6 +68,8 @@ python mock_backend.py   # http://localhost:8000
 
 Open any Gmail thread and try each tab — you'll get canned-but-shaped responses.
 
+Link for main backend repository : [https://github.com/vickyxkumar/email-copilot](https://github.com/vickyxkumar/email-copilot)
+
 ## How it reads the open thread
 
 - **thread_id** — from `data-legacy-thread-id` on the open conversation (Gmail's API/hex id), falling back to the URL hash. This is what's sent to your backend.
